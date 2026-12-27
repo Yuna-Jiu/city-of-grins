@@ -1,0 +1,2953 @@
+[
+  {
+    "kind": "palm",
+    "pos": [
+      -119.002,
+      2.017,
+      -173.589
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      -110.89,
+      2.016,
+      -173.588
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      -113.89,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      -102.779,
+      2.016,
+      -173.588
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      -105.78,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      -94.671,
+      2.018,
+      -173.59
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      -97.67,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      -37.9,
+      2.02,
+      -173.589
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      -40.9,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      -29.789,
+      2.017,
+      -173.592
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      -32.79,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      -11.716,
+      2.016,
+      -173.589
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      -14.718,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      -3.609,
+      2.019,
+      -173.589
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      -6.608,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      4.5,
+      2.018,
+      -173.59
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      1.502,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      12.613,
+      2.018,
+      -173.59
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      9.612,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      20.721,
+      2.019,
+      -173.59
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      17.722,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      28.833,
+      2.018,
+      -173.591
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      25.832,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      45.5,
+      2.019,
+      -173.589
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      53.612,
+      2.017,
+      -173.59
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      50.61,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      61.721,
+      2.019,
+      -173.59
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      58.72,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      69.831,
+      2.02,
+      -173.59
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      66.83,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      77.94,
+      2.016,
+      -173.588
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      74.94,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      86.049,
+      2.018,
+      -173.59
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      83.05,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      94.161,
+      2.02,
+      -173.59
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      91.16,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      102.271,
+      2.018,
+      -173.589
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "palm",
+    "pos": [
+      99.27,
+      2.028,
+      -175.288
+    ],
+    "radius": 0.65,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      69.724,
+      2.019,
+      -220.295
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      68.173,
+      8.545,
+      -221.865
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      102.69,
+      2.021,
+      -213.446
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -76.173,
+      2.021,
+      -239.019
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      64.958,
+      2.021,
+      -215.045
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -12.938,
+      2.021,
+      -221.64
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      15.173,
+      2.019,
+      -214.383
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      72.619,
+      2.021,
+      -211.726
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -5.057,
+      2.021,
+      -211.357
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -47.847,
+      2.021,
+      -240.542
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -76.726,
+      2.021,
+      -245.426
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      102.142,
+      2.021,
+      -231.187
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      63.689,
+      2.021,
+      -283.785
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      53.533,
+      2.021,
+      -293.986
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -69.446,
+      2.021,
+      -299.864
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      18.686,
+      2.021,
+      -299.153
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      101.879,
+      2.017,
+      -272.049
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      101.98,
+      8.066,
+      -275.287
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -123.526,
+      2.02,
+      -289.878
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -44.999,
+      2.021,
+      -258.516
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -114.994,
+      2.021,
+      -286.729
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -123.466,
+      2.019,
+      -296.709
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      85.679,
+      2.021,
+      -338.393
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      108.904,
+      2.016,
+      -369.807
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      114.808,
+      2.017,
+      -379.076
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      112.664,
+      8.46,
+      -379.925
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      113.429,
+      2.021,
+      -334.006
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      19.478,
+      2.021,
+      -326.484
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      105.377,
+      2.021,
+      -377.183
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      10.262,
+      2.021,
+      -433.981
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      101.091,
+      2.021,
+      -424.986
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      75.189,
+      2.021,
+      -453.777
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -68.979,
+      2.021,
+      -428.161
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -135.573,
+      2.016,
+      -445.002
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -36.264,
+      2.019,
+      -428.671
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -38.05,
+      9.888,
+      -430.508
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -35.657,
+      9.526,
+      -431.59
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -122.676,
+      2.021,
+      -442.254
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      80.623,
+      2.015,
+      -419.741
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      78.036,
+      7.634,
+      -421.646
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      80.08,
+      7.551,
+      -422.323
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      123.533,
+      2.021,
+      -449.671
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -128.494,
+      2.016,
+      -431.711
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -130.692,
+      8.748,
+      -432.322
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      43.203,
+      2.021,
+      -443.945
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      115.129,
+      2.021,
+      -432.687
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      75.497,
+      2.017,
+      -391.204
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      72.714,
+      9.489,
+      -392.694
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      77.11,
+      2.017,
+      -488.73
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      151.677,
+      2.016,
+      -498.812
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -143.786,
+      2.018,
+      -485.333
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -146.197,
+      8.999,
+      -486.292
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      91.477,
+      2.021,
+      -457.481
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -140.097,
+      2.016,
+      -463.224
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -141.255,
+      8.874,
+      -465.28
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -138.228,
+      9.12,
+      -466.084
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -137.442,
+      8.889,
+      -463.047
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      136.155,
+      2.021,
+      -477.284
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      112.52,
+      2.02,
+      -476.011
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      134.429,
+      2.021,
+      -483.96
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      119.09,
+      2.021,
+      -530.787
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      84.128,
+      2.017,
+      -545.976
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      81.35,
+      8.371,
+      -546.416
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -70.149,
+      10.021,
+      -614.228
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -83.488,
+      10.021,
+      -613.025
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -75.871,
+      10.017,
+      -619.789
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -71.275,
+      10.018,
+      -629.743
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      -19.095,
+      10.015,
+      -610.5
+    ],
+    "radius": 1.1,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      -31.368,
+      2.028,
+      -176.689
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -31.942,
+      2.021,
+      -182.836
+    ],
+    "radius": 1.27,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      -33.4,
+      2.028,
+      -188.531
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -33.647,
+      2.018,
+      -194.678
+    ],
+    "radius": 0.99,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      -34.835,
+      2.028,
+      -201.14
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_bench",
+    "pos": [
+      -35.066,
+      2.032,
+      -207.287
+    ],
+    "size": [
+      0.65,
+      1.1,
+      2.32
+    ]
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      -36.061,
+      2.028,
+      -214.173
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -36.044,
+      2.021,
+      -220.32
+    ],
+    "radius": 1.27,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      -37.146,
+      2.028,
+      -227.625
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -37.46,
+      2.019,
+      -247.105
+    ],
+    "radius": 0.99,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      -38.016,
+      2.028,
+      -253.727
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_bench",
+    "pos": [
+      -37.477,
+      2.032,
+      -259.874
+    ],
+    "size": [
+      0.65,
+      1.1,
+      2.32
+    ]
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -19.781,
+      2.021,
+      -426.755
+    ],
+    "radius": 1.27,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      -20.607,
+      2.028,
+      -432.364
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -20.627,
+      2.017,
+      -438.51
+    ],
+    "radius": 0.99,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      -22.043,
+      2.028,
+      -446.08
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_bench",
+    "pos": [
+      -22.362,
+      2.032,
+      -452.227
+    ],
+    "size": [
+      0.65,
+      1.1,
+      2.32
+    ]
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      -23.285,
+      2.028,
+      -459.715
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -22.795,
+      2.021,
+      -465.862
+    ],
+    "radius": 1.27,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -21.584,
+      2.028,
+      -498.067
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -23.578,
+      2.032,
+      -504.214
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -23.831,
+      2.028,
+      -510.851
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      -11.514,
+      2.028,
+      -177.055
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -14.032,
+      2.028,
+      -190.512
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -14.88,
+      2.017,
+      -196.659
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -16.392,
+      2.028,
+      -204.597
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -16.291,
+      2.032,
+      -210.744
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -17.759,
+      2.028,
+      -217.432
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -17.748,
+      2.021,
+      -223.579
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -18.009,
+      2.028,
+      -229.246
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -17.646,
+      2.019,
+      -247.483
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      -17.823,
+      2.028,
+      -254.2
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      -17.544,
+      2.028,
+      -271.83
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -17.258,
+      2.018,
+      -273.92
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -17.372,
+      2.028,
+      -280.93
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -16.395,
+      2.02,
+      -287.078
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -16.864,
+      2.028,
+      -293.508
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -16.009,
+      2.021,
+      -299.655
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      -0.607,
+      2.028,
+      -397.335
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_bench",
+    "pos": [
+      0.799,
+      2.032,
+      -403.482
+    ],
+    "radius": 0.95,
+    "height": 1.1
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      0.252,
+      2.028,
+      -409.922
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      0.586,
+      2.019,
+      -416.07
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      0.207,
+      2.028,
+      -421.955
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      27.091,
+      2.028,
+      -179.42
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      25.695,
+      2.021,
+      -185.567
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      25.531,
+      2.028,
+      -193.852
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      24.459,
+      2.019,
+      -199.999
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      24.025,
+      2.028,
+      -205.239
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      22.42,
+      2.032,
+      -211.386
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      22.67,
+      2.028,
+      -218.491
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      22.137,
+      2.021,
+      -224.638
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      22.396,
+      2.028,
+      -230.776
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      21.746,
+      2.018,
+      -236.922
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      23.048,
+      2.028,
+      -245.209
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      23.272,
+      2.016,
+      -251.356
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      24.079,
+      2.028,
+      -257.416
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_bench",
+    "pos": [
+      23.82,
+      2.032,
+      -263.563
+    ],
+    "radius": 0.95,
+    "height": 1.1
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      25.396,
+      2.028,
+      -270.044
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      25.815,
+      2.02,
+      -276.191
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      29.637,
+      2.028,
+      -296.276
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      30.729,
+      2.021,
+      -302.423
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      32.01,
+      2.028,
+      -307.677
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_bench",
+    "pos": [
+      32.052,
+      2.032,
+      -313.824
+    ],
+    "radius": 0.95,
+    "height": 1.1
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      33.794,
+      2.028,
+      -322.085
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      34.155,
+      2.017,
+      -328.233
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      34.888,
+      2.028,
+      -333.45
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      35.856,
+      2.028,
+      -347.805
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      35.788,
+      2.016,
+      -353.953
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      36.014,
+      2.028,
+      -360.95
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      34.878,
+      2.032,
+      -367.097
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      35.366,
+      2.028,
+      -372.669
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      34.535,
+      2.021,
+      -378.816
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      32.144,
+      2.028,
+      -398.165
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      30.273,
+      2.02,
+      -404.311
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      27.96,
+      2.028,
+      -411.848
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      24.682,
+      2.032,
+      -417.995
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      22.738,
+      2.028,
+      -424.883
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      19.902,
+      2.018,
+      -431.029
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      46.416,
+      2.028,
+      -181.415
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      45.257,
+      2.021,
+      -187.562
+    ],
+    "radius": 1.27,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      44.841,
+      2.028,
+      -195.417
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      43.489,
+      2.018,
+      -201.565
+    ],
+    "radius": 0.99,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      43.345,
+      2.028,
+      -207.057
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_bench",
+    "pos": [
+      42.319,
+      2.032,
+      -213.204
+    ],
+    "size": [
+      0.65,
+      1.1,
+      2.32
+    ]
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      42.142,
+      2.028,
+      -220.045
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      41.394,
+      2.021,
+      -226.192
+    ],
+    "radius": 1.27,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      41.99,
+      2.028,
+      -233.486
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      41.587,
+      2.015,
+      -239.632
+    ],
+    "radius": 1.0,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      42.372,
+      2.028,
+      -246.168
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      42.121,
+      2.019,
+      -252.314
+    ],
+    "radius": 0.99,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      43.023,
+      2.028,
+      -258.46
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_bench",
+    "pos": [
+      43.072,
+      2.032,
+      -264.607
+    ],
+    "size": [
+      0.65,
+      1.1,
+      2.32
+    ]
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      43.973,
+      2.028,
+      -272.069
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      43.911,
+      2.017,
+      -278.215
+    ],
+    "radius": 0.99,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      46.541,
+      2.016,
+      -292.012
+    ],
+    "radius": 1.0,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      48.438,
+      2.028,
+      -296.96
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      49.558,
+      2.021,
+      -303.107
+    ],
+    "radius": 1.27,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      51.933,
+      2.028,
+      -311.387
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_bench",
+    "pos": [
+      52.352,
+      2.032,
+      -317.534
+    ],
+    "size": [
+      0.65,
+      1.1,
+      2.32
+    ]
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      53.418,
+      2.028,
+      -324.292
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      53.471,
+      2.016,
+      -330.441
+    ],
+    "radius": 0.99,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      54.575,
+      2.028,
+      -336.945
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      54.45,
+      2.021,
+      -343.092
+    ],
+    "radius": 1.27,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      55.294,
+      2.028,
+      -349.26
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      54.882,
+      2.018,
+      -355.409
+    ],
+    "radius": 0.99,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      55.366,
+      2.028,
+      -361.316
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_bench",
+    "pos": [
+      54.686,
+      2.032,
+      -367.463
+    ],
+    "size": [
+      0.65,
+      1.1,
+      2.32
+    ]
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      54.351,
+      2.028,
+      -375.099
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      53.064,
+      2.021,
+      -381.246
+    ],
+    "radius": 1.27,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      50.315,
+      2.028,
+      -400.706
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      47.919,
+      2.02,
+      -406.853
+    ],
+    "radius": 0.99,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      46.143,
+      2.028,
+      -413.395
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_bench",
+    "pos": [
+      43.403,
+      2.032,
+      -419.542
+    ],
+    "size": [
+      0.65,
+      1.1,
+      2.32
+    ]
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      41.398,
+      2.028,
+      -425.521
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      38.332,
+      2.017,
+      -431.668
+    ],
+    "radius": 0.99,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      35.11,
+      2.028,
+      -439.051
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      31.138,
+      2.019,
+      -445.198
+    ],
+    "radius": 0.99,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      28.136,
+      2.028,
+      -451.847
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      24.85,
+      2.021,
+      -457.994
+    ],
+    "radius": 1.27,
+    "height": 2.8
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      23.331,
+      2.028,
+      -465.313
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_bench",
+    "pos": [
+      21.945,
+      2.032,
+      -471.46
+    ],
+    "size": [
+      0.65,
+      1.1,
+      2.32
+    ]
+  },
+  {
+    "kind": "river_lamp",
+    "pos": [
+      21.524,
+      2.028,
+      -477.027
+    ],
+    "radius": 0.28,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      22.103,
+      2.021,
+      -495.967
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      22.501,
+      2.028,
+      -503.174
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "river_tree",
+    "pos": [
+      23.853,
+      2.019,
+      -509.322
+    ],
+    "radius": 1.05,
+    "height": 2.8
+  },
+  {
+    "kind": "planter_tree",
+    "pos": [
+      -55.709,
+      1.991,
+      -329.113
+    ],
+    "radius": 1.35,
+    "height": 2.8
+  },
+  {
+    "kind": "planter_tree",
+    "pos": [
+      -36.707,
+      1.984,
+      -332.14
+    ],
+    "radius": 1.35,
+    "height": 2.8
+  },
+  {
+    "kind": "planter_tree",
+    "pos": [
+      -40.337,
+      2.004,
+      -348.835
+    ],
+    "radius": 1.35,
+    "height": 2.8
+  },
+  {
+    "kind": "planter_tree",
+    "pos": [
+      -38.276,
+      1.986,
+      -364.384
+    ],
+    "radius": 1.35,
+    "height": 2.8
+  },
+  {
+    "kind": "planter_tree",
+    "pos": [
+      -41.345,
+      1.973,
+      -368.828
+    ],
+    "radius": 1.35,
+    "height": 2.8
+  },
+  {
+    "kind": "planter_tree",
+    "pos": [
+      -37.455,
+      1.98,
+      -375.775
+    ],
+    "radius": 1.35,
+    "height": 2.8
+  },
+  {
+    "kind": "planter_tree",
+    "pos": [
+      -20.795,
+      1.993,
+      -380.739
+    ],
+    "radius": 1.35,
+    "height": 2.8
+  },
+  {
+    "kind": "planter_tree",
+    "pos": [
+      -1.171,
+      1.987,
+      -378.302
+    ],
+    "radius": 1.35,
+    "height": 2.8
+  },
+  {
+    "kind": "planter_tree",
+    "pos": [
+      -15.597,
+      1.989,
+      -309.685
+    ],
+    "radius": 1.35,
+    "height": 2.8
+  },
+  {
+    "kind": "planter_tree",
+    "pos": [
+      -39.577,
+      1.986,
+      -310.486
+    ],
+    "radius": 1.35,
+    "height": 2.8
+  },
+  {
+    "kind": "planter_tree",
+    "pos": [
+      -64.156,
+      1.987,
+      -349.278
+    ],
+    "radius": 1.35,
+    "height": 2.8
+  },
+  {
+    "kind": "palm_base",
+    "pos": [
+      -39.625,
+      2.015,
+      -326.501
+    ],
+    "radius": 0.9,
+    "height": 2.8
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -39.214,
+      2.015,
+      -325.998
+    ],
+    "size": [
+      2.17,
+      0.75,
+      2.92
+    ]
+  },
+  {
+    "kind": "palm_base",
+    "pos": [
+      -36.396,
+      2.021,
+      -343.435
+    ],
+    "radius": 0.9,
+    "height": 2.8
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -36.685,
+      2.015,
+      -343.544
+    ],
+    "size": [
+      2.24,
+      0.75,
+      2.93
+    ]
+  },
+  {
+    "kind": "palm_base",
+    "pos": [
+      -36.641,
+      2.016,
+      -362.164
+    ],
+    "radius": 0.9,
+    "height": 2.8
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -36.259,
+      2.015,
+      -361.806
+    ],
+    "size": [
+      2.27,
+      0.75,
+      2.96
+    ]
+  },
+  {
+    "kind": "palm_base",
+    "pos": [
+      -32.245,
+      2.03,
+      -371.935
+    ],
+    "radius": 0.9,
+    "height": 2.8
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -32.138,
+      2.015,
+      -372.108
+    ],
+    "size": [
+      2.28,
+      0.75,
+      2.84
+    ]
+  },
+  {
+    "kind": "palm_base",
+    "pos": [
+      -58.318,
+      2.015,
+      -333.749
+    ],
+    "radius": 0.9,
+    "height": 2.8
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -58.432,
+      2.015,
+      -333.197
+    ],
+    "size": [
+      2.1,
+      0.75,
+      2.75
+    ]
+  },
+  {
+    "kind": "palm_base",
+    "pos": [
+      -9.524,
+      2.025,
+      -332.92
+    ],
+    "radius": 0.9,
+    "height": 2.8
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -9.624,
+      2.015,
+      -333.071
+    ],
+    "size": [
+      2.26,
+      0.75,
+      2.89
+    ]
+  },
+  {
+    "kind": "palm_base",
+    "pos": [
+      -7.483,
+      2.012,
+      -345.54
+    ],
+    "radius": 0.9,
+    "height": 2.8
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -7.593,
+      2.015,
+      -344.903
+    ],
+    "size": [
+      2.25,
+      0.75,
+      2.95
+    ]
+  },
+  {
+    "kind": "palm_base",
+    "pos": [
+      -4.098,
+      2.031,
+      -366.901
+    ],
+    "radius": 0.9,
+    "height": 2.8
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -3.957,
+      2.015,
+      -366.949
+    ],
+    "size": [
+      2.38,
+      0.75,
+      2.92
+    ]
+  },
+  {
+    "kind": "palm_base",
+    "pos": [
+      -15.792,
+      2.012,
+      -321.16
+    ],
+    "radius": 0.9,
+    "height": 2.8
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -16.305,
+      2.015,
+      -320.916
+    ],
+    "size": [
+      2.2,
+      0.75,
+      2.81
+    ]
+  },
+  {
+    "kind": "palm_base",
+    "pos": [
+      -41.147,
+      2.021,
+      -313.856
+    ],
+    "radius": 0.9,
+    "height": 2.8
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -40.98,
+      2.015,
+      -314.121
+    ],
+    "size": [
+      2.11,
+      0.75,
+      2.75
+    ]
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -46.459,
+      2.015,
+      -327.604
+    ],
+    "size": [
+      4.08,
+      0.75,
+      2.07
+    ]
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -40.586,
+      2.015,
+      -334.071
+    ],
+    "size": [
+      2.67,
+      0.75,
+      3.73
+    ]
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -41.746,
+      2.015,
+      -341.251
+    ],
+    "size": [
+      1.33,
+      0.75,
+      6.65
+    ]
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -40.281,
+      2.015,
+      -353.103
+    ],
+    "size": [
+      1.46,
+      0.75,
+      3.83
+    ]
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -37.039,
+      2.015,
+      -322.631
+    ],
+    "size": [
+      2.48,
+      0.75,
+      4.34
+    ]
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -24.346,
+      2.015,
+      -359.692
+    ],
+    "size": [
+      2.68,
+      0.75,
+      5.32
+    ]
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -5.994,
+      2.015,
+      -349.413
+    ],
+    "size": [
+      1.66,
+      0.75,
+      2.61
+    ]
+  },
+  {
+    "kind": "flowerbed",
+    "pos": [
+      -1.733,
+      2.015,
+      -372.633
+    ],
+    "size": [
+      1.61,
+      0.75,
+      3.73
+    ]
+  },
+  {
+    "kind": "bench",
+    "pos": [
+      -49.244,
+      2.028,
+      -332.682
+    ],
+    "radius": 0.95,
+    "height": 1.1
+  },
+  {
+    "kind": "bench",
+    "pos": [
+      -36.76,
+      2.028,
+      -335.092
+    ],
+    "radius": 0.95,
+    "height": 1.1
+  },
+  {
+    "kind": "bench",
+    "pos": [
+      -35.265,
+      2.028,
+      -346.089
+    ],
+    "radius": 0.95,
+    "height": 1.1
+  },
+  {
+    "kind": "bench",
+    "pos": [
+      -32.18,
+      2.028,
+      -360.298
+    ],
+    "radius": 0.95,
+    "height": 1.1
+  },
+  {
+    "kind": "bench",
+    "pos": [
+      -29.824,
+      2.028,
+      -367.697
+    ],
+    "radius": 0.95,
+    "height": 1.1
+  },
+  {
+    "kind": "bench",
+    "pos": [
+      -9.466,
+      2.028,
+      -335.76
+    ],
+    "radius": 0.95,
+    "height": 1.1
+  },
+  {
+    "kind": "umbrella_table",
+    "pos": [
+      -44.03,
+      2.016,
+      -220.24
+    ],
+    "radius": 1.38,
+    "height": 2.4
+  },
+  {
+    "kind": "umbrella_table",
+    "pos": [
+      -44.38,
+      2.016,
+      -229.8
+    ],
+    "radius": 1.38,
+    "height": 2.4
+  },
+  {
+    "kind": "umbrella_table",
+    "pos": [
+      23.0,
+      2.016,
+      -385.0
+    ],
+    "radius": 0.95,
+    "height": 2.4
+  },
+  {
+    "kind": "umbrella_table",
+    "pos": [
+      23.0,
+      2.016,
+      -389.52
+    ],
+    "radius": 0.95,
+    "height": 2.4
+  },
+  {
+    "kind": "umbrella_table",
+    "pos": [
+      66.0,
+      2.016,
+      -288.52
+    ],
+    "radius": 0.95,
+    "height": 2.4
+  },
+  {
+    "kind": "umbrella_table",
+    "pos": [
+      69.37,
+      2.016,
+      -486.0
+    ],
+    "radius": 0.95,
+    "height": 2.4
+  },
+  {
+    "kind": "umbrella_table",
+    "pos": [
+      65.0,
+      2.016,
+      -490.52
+    ],
+    "radius": 0.95,
+    "height": 2.4
+  },
+  {
+    "kind": "umbrella_table",
+    "pos": [
+      69.37,
+      2.016,
+      -490.52
+    ],
+    "radius": 0.95,
+    "height": 2.4
+  },
+  {
+    "kind": "umbrella_table",
+    "pos": [
+      -77.0,
+      2.016,
+      -212.0
+    ],
+    "radius": 0.95,
+    "height": 2.4
+  },
+  {
+    "kind": "umbrella_table",
+    "pos": [
+      -77.0,
+      2.016,
+      -216.52
+    ],
+    "radius": 0.95,
+    "height": 2.4
+  },
+  {
+    "kind": "street_tree",
+    "pos": [
+      71.25,
+      2.035,
+      -502.0
+    ],
+    "radius": 1.0,
+    "height": 2.8
+  }
+]
